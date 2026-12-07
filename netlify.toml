@@ -3,6 +3,3 @@
   command = "ELEVENTY_ENV=production eleventy"
 [dev]
   browser = "none"
-
-# [[plugins]]
-#     package = "./plugins/books-cache"
