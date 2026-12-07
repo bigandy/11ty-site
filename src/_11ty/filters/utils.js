@@ -71,6 +71,13 @@ export const removeDraftsFromTagsListFilter = (drafts) => {
 	});
 };
 
+/* Remove posts that have _ in their filename. */
+export const removeStartingWithUnderscoreFilter = ((post) => {
+	if (!post.inputPath.includes('_')) {
+		return post;
+	}
+});
+
 export const readablePostDateFilter = (dateObj) => {
 	return getPostDate(dateObj);
 };
