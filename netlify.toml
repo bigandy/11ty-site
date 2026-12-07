@@ -4,5 +4,5 @@
 [dev]
   browser = "none"
 
-[[plugins]]
-    package = "./plugins/books-cache"
+# [[plugins]]
+#     package = "./plugins/books-cache"
